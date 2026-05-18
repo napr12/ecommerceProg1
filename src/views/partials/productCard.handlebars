@@ -1,0 +1,10 @@
+<article class="product-card" data-id="{{productId this}}">
+  {{> productImage}}
+  <div class="product-card-body">
+    <h2><a href="/products/{{productId this}}">{{title}}</a></h2>
+    <p class="category">{{category}}</p>
+    <p class="price">{{formatPrice price}}</p>
+    <p class="stock">Stock: {{stock}}</p>
+    <a class="btn" href="/products/{{productId this}}">Ver detalle</a>
+  </div>
+</article>

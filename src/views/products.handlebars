@@ -1,0 +1,17 @@
+{{> pageHeader heading="Catálogo de productos" showLiveBadge=true}}
+
+{{> productFilters}}
+
+<div id="products-grid" class="products-grid">
+  {{#if products.length}}
+    {{#each products}}
+      {{> productCard}}
+    {{/each}}
+  {{else}}
+    {{> emptyState message="No hay productos para mostrar."}}
+  {{/if}}
+</div>
+
+{{> pagination basePath="/products" limit=limit query=query pagination=pagination}}
+
+<script src="/js/realtime.js"></script>

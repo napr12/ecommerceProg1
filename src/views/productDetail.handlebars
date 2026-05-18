@@ -1,0 +1,13 @@
+<article class="product-detail">
+  {{#with product}}
+    {{> productImage large=true}}
+  {{/with}}
+
+  <div class="detail-info">
+    {{> productDetailInfo}}
+    {{> addToCartForm product=product}}
+    {{> backLink href="/products" label="← Volver al listado"}}
+  </div>
+</article>
+
+<script src="/js/productDetail.js"></script>

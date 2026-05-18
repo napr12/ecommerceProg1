@@ -1,0 +1,13 @@
+<nav class="pagination" id="{{#if paginationId}}{{paginationId}}{{else}}pagination{{/if}}">
+  {{#if pagination.hasPrevPage}}
+    <a href="{{basePath}}?page={{pagination.prevPage}}&limit={{limit}}{{#if query.title}}&title={{encode query.title}}{{/if}}{{#if query.category}}&category={{encode query.category}}{{/if}}{{#if query.sort}}&sort={{query.sort}}{{/if}}">
+      &larr; Anterior
+    </a>
+  {{/if}}
+  <span>Página {{pagination.page}} de {{pagination.totalPages}}</span>
+  {{#if pagination.hasNextPage}}
+    <a href="{{basePath}}?page={{pagination.nextPage}}&limit={{limit}}{{#if query.title}}&title={{encode query.title}}{{/if}}{{#if query.category}}&category={{encode query.category}}{{/if}}{{#if query.sort}}&sort={{query.sort}}{{/if}}">
+      Siguiente &rarr;
+    </a>
+  {{/if}}
+</nav>

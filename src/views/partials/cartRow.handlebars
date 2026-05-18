@@ -1,0 +1,16 @@
+<tr>
+  <td>
+    {{#if product}}
+      <a href="/products/{{productId product}}">{{product.title}}</a>
+    {{else}}
+      Producto no disponible
+    {{/if}}
+  </td>
+  <td>
+    {{#if product}}{{formatPrice product.price}}{{else}}—{{/if}}
+  </td>
+  <td>{{quantity}}</td>
+  <td>
+    {{#if product}}{{formatPrice (multiply product.price quantity)}}{{else}}—{{/if}}
+  </td>
+</tr>

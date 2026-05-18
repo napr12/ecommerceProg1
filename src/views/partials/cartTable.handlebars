@@ -1,0 +1,15 @@
+<table class="cart-table">
+  <thead>
+    <tr>
+      <th>Producto</th>
+      <th>Precio</th>
+      <th>Cantidad</th>
+      <th>Subtotal</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each cart.products}}
+      {{> cartRow product=this.product quantity=this.quantity}}
+    {{/each}}
+  </tbody>
+</table>

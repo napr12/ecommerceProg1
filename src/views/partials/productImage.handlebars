@@ -1,0 +1,9 @@
+{{#if (first thumbnails)}}
+  <img
+    src="{{first thumbnails}}"
+    alt="{{title}}"
+    class="{{#if large}}detail-img{{/if}}"
+  />
+{{else}}
+  <div class="placeholder-img{{#if large}} large{{/if}}">Sin imagen</div>
+{{/if}}

@@ -1,0 +1,29 @@
+<form class="filters" method="GET" action="/products">
+  <input
+    type="text"
+    name="title"
+    placeholder="Buscar por título"
+    value="{{query.title}}"
+  />
+  <input
+    type="text"
+    name="category"
+    placeholder="Categoría"
+    value="{{query.category}}"
+  />
+  <select name="sort">
+    <option value="createdAt:desc" {{#if (eq query.sort 'createdAt:desc')}}selected{{/if}}>
+      Más recientes
+    </option>
+    <option value="price:asc" {{#if (eq query.sort 'price:asc')}}selected{{/if}}>
+      Precio: menor a mayor
+    </option>
+    <option value="price:desc" {{#if (eq query.sort 'price:desc')}}selected{{/if}}>
+      Precio: mayor a menor
+    </option>
+    <option value="title:asc" {{#if (eq query.sort 'title:asc')}}selected{{/if}}>
+      Título A-Z
+    </option>
+  </select>
+  <button type="submit" class="btn">Filtrar</button>
+</form>

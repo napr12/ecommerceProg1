@@ -1,0 +1,14 @@
+{{> pageHeader heading="Mi carrito" subtitle=cartSubtitle}}
+
+{{#if cart.products.length}}
+  {{> cartTable cart=cart}}
+  <div class="cart-summary">
+    <p>Productos distintos: <strong>{{cart.products.length}}</strong></p>
+  </div>
+{{else}}
+  {{> emptyState message="Tu carrito está vacío. ¡Explorá el catálogo!"}}
+{{/if}}
+
+<div class="cart-actions-footer">
+  {{> backLink href="/products" label="← Seguir comprando"}}
+</div>
